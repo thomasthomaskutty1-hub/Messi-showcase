@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LM10 — The Architecture of Greatness</title>
+  <meta name="description" content="An editorial archive celebrating Lionel Andrés Messi: 930+ senior goals, 8 Ballon d'Ors, 47 trophies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Ambient Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Glassmorphic Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#top" class="logo">LM<span>10</span></a>
+    <div class="nav-links">
+      <a href="#evolution">01 / Eras</a>
+      <a href="#precision">02 / Biomechanics</a>
+      <a href="#telemetry">03 / Telemetry</a>
+      <a href="#legacy">04 / Legacy</a>
+    </div>
+    <a href="#telemetry" class="nav-cta">Career Specs</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="hero-portrait-stage" aria-hidden="true">
+      <img src="images/01-hero-portrait.jpg" alt="Lionel Messi Hero Portrait" class="hero-bg" />
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="hero-content reveal">
+      <div class="badge">ROSARIO • BARCELONA • MIAMI • 2004–2026</div>
+      <h1>LIONEL<br /><span>MESSI</span></h1>
+      <p class="subtitle">930+ Senior Goals. 8 Ballon d'Ors. 47 Trophies.<br />Precision engineering in human form.</p>
+      <div class="hero-metrics">
+        <div class="h-metric">
+          <div class="h-value">
+            <span class="h-num" data-target="930">0</span><span class="plus">+</span>
+          </div>
+          <span class="h-label">CAREER GOALS</span>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="h-metric">
+          <div class="h-value">
+            <span class="h-num" data-target="420">0</span><span class="plus">+</span>
+          </div>
+          <span class="h-label">ASSISTS</span>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="h-metric">
+          <div class="h-value">
+            <span class="h-num" data-target="8">0</span><span class="plus">×</span>
+          </div>
+          <span class="h-label">BALLON D'OR</span>
+        </div>
+      </div>
+    </div>
+    <a href="#evolution" class="scroll-indicator">
+      <span>SCROLL TO EXPLORE</span>
+      <div class="scroll-line"></div>
+    </a>
+  </header>
+
+  <main>
+    <!-- Sticky Portrait Scrollytelling Section -->
+    <section id="evolution" class="scrolly-section">
+      <div class="sticky-visual">
+        <div class="era-frame">
+          <img src="images/02-barca-era.jpg" alt="FC Barcelona Era" class="era-img active" data-step="0" />
+          <img src="images/03-argentina-era.jpg" alt="Argentina World Cup Era" class="era-img" data-step="1" />
+          <img src="images/04-miami-era.jpg" alt="Inter Miami Era" class="era-img" data-step="2" />
+          <div class="visual-vignette" aria-hidden="true"></div>
+          <span class="frame-corner tl" aria-hidden="true"></span>
+          <span class="frame-corner tr" aria-hidden="true"></span>
+          <span class="frame-corner bl" aria-hidden="true"></span>
+          <span class="frame-corner br" aria-hidden="true"></span>
+          <div class="era-watermark" id="eraWatermark">BARCELONA</div>
+        </div>
+      </div>
+
+      <div class="scroll-steps">
+        <article class="step-card active" data-step="0" data-watermark="BARCELONA">
+          <span class="step-tag">01 / FC BARCELONA (2004–2021)</span>
+          <h2>The La Masia Blueprint</h2>
+          <p>Seventeen seasons of unmatched spatial awareness, sub-second directional bursts, and historical dominance at Camp Nou.</p>
+          <div class="glass-stats">
+            <div class="g-stat"><strong>672</strong><span>Club Goals</span></div>
+            <div class="g-stat"><strong>10×</strong><span>La Liga</span></div>
+            <div class="g-stat"><strong>4×</strong><span>UCL Titles</span></div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="1" data-watermark="ARGENTINA">
+          <span class="step-tag">02 / ARGENTINA (2005–2026)</span>
+          <h2>World Champion &amp; National Icon</h2>
+          <p>Crowned world champion in 2022 and led La Albiceleste to consecutive World Cup finals before retiring as Argentina's all-time top scorer.</p>
+          <div class="glass-stats">
+            <div class="g-stat"><strong>126</strong><span>Int. Goals</span></div>
+            <div class="g-stat"><strong>208</strong><span>Caps</span></div>
+            <div class="g-stat"><strong>2022</strong><span>World Cup</span></div>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="2" data-watermark="MIAMI CF">
+          <span class="step-tag">03 / INTER MIAMI CF (2023–PRESENT)</span>
+          <h2>North American Dominance</h2>
+          <p>Redefined Major League Soccer, securing the 2025 MLS Cup, 2026 Golden Boot, and three consecutive Landon Donovan MLS MVP awards.</p>
+          <div class="glass-stats">
+            <div class="g-stat"><strong>3×</strong><span>MLS MVP</span></div>
+            <div class="g-stat"><strong>26</strong><span>2026 Goals</span></div>
+            <div class="g-stat"><strong>47</strong><span>Trophies</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Close-Up Detail & Biomechanics Bento Grid -->
+    <section id="precision" class="detail-section">
+      <div class="section-header reveal">
+        <span class="step-tag">04 / BIOMECHANICS &amp; ARCHITECTURE</span>
+        <h2>Engineered for Impossible Angles.</h2>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-photo tilt-card reveal">
+          <img src="images/05-focus-detail.jpg" alt="Messi Free Kick Focus" />
+          <div class="photo-caption">DEAD-BALL TRAJECTORY • 65+ DIRECT FREE KICKS</div>
+        </div>
+
+        <div class="bento-cards">
+          <div class="bento-box tilt-card reveal">
+            <span class="box-num">01</span>
+            <h3>1.70 m Center of Gravity</h3>
+            <p>Ultra-low center of mass combined with rapid stride frequency enables instant body feints at full sprint without losing equilibrium.</p>
+          </div>
+
+          <div class="bento-box tilt-card reveal">
+            <span class="box-num">02</span>
+            <h3>Surgical Left-Foot Torque</h3>
+            <p>High-RPM topspin curl capable of clearing defensive walls from 25+ meters with millimeter corner accuracy.</p>
+          </div>
+
+          <div class="bento-box highlight tilt-card reveal">
+            <span class="box-num">03</span>
+            <h3>360° Spatial Vision</h3>
+            <p>Constant pre-scan head movement maps passing lanes before ball reception, producing over 420 career assists.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Telemetry Table -->
+    <section id="telemetry" class="table-section reveal">
+      <div class="section-header">
+        <span class="step-tag">05 / FULL SPECIFICATION SHEET</span>
+        <h2>Career Telemetry</h2>
+      </div>
+      <div class="telemetry-wrapper">
+        <table>
+          <tbody>
+            <tr><td>Full Name</td><td>Lionel Andrés Messi</td></tr>
+            <tr><td>Origin</td><td>Rosario, Argentina (June 24, 1987)</td></tr>
+            <tr><td>Stature / Weight</td><td>1.70 m (5 ft 7 in) • 72 kg</td></tr>
+            <tr><td>Primary Foot</td><td>Left (930+ Senior Goals)</td></tr>
+            <tr><td>Playmaking Output</td><td>420+ Senior Assists • 1,350+ Goal Contributions</td></tr>
+            <tr><td>Ballon d'Or Record</td><td>8× Winner (2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023)</td></tr>
+            <tr><td>European Golden Shoes</td><td>6× Winner (All-Time Record)</td></tr>
+            <tr><td>Major Silverware</td><td>47 Team Trophies (Most Decorated Player in History)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Final Legacy Section -->
+    <section id="legacy" class="legacy-section">
+      <div class="legacy-halo" aria-hidden="true"></div>
+      <img src="images/06-ballon-dor.jpg" alt="Lionel Messi 8 Ballon d'Ors" class="legacy-bg" />
+      <div class="legacy-overlay" aria-hidden="true"></div>
+      <div class="legacy-content reveal">
+        <span class="step-tag">06 / ETERNAL LEGACY</span>
+        <h2>Eight Times Infinite.</h2>
+        <p>An enduring benchmark of artistry, longevity, and championship mentality.</p>
+        <a href="#top" class="gold-btn">Return to Top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>LM10 ARCHIVE • DESIGNED FOR LIONEL MESSI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
